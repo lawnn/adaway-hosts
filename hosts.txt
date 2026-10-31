@@ -5,8 +5,8 @@
 #         https://logroid.blogspot.com/
 #         https://twitter.com/logroid
 #
-# last updated: 2026/10/01
-# block hosts: 12540 entry
+# last updated: 2026/11/01
+# block hosts: 12493 entry
 
 # 00fun.com
 127.0.0.1 00fun.com
@@ -1605,7 +1605,6 @@
 127.0.0.1 adserver.4clicks.org
 
 # 4clvr.jp
-127.0.0.1 4clvr.jp
 127.0.0.1 ad.4clvr.jp
 
 # 4gamer.net
@@ -1803,7 +1802,6 @@
 127.0.0.1 rot8.a8.net
 127.0.0.1 rot9.a8.net
 127.0.0.1 rpx.a8.net
-127.0.0.1 sftp.a8.net
 127.0.0.1 statics.a8.net
 127.0.0.1 support.a8.net
 127.0.0.1 techdev-portal.a8.net
@@ -2208,7 +2206,6 @@
 # ad2000.org
 
 # ad24.ru
-127.0.0.1 ad.ad24.ru
 
 # ad2click.nl
 
@@ -2579,7 +2576,6 @@
 127.0.0.1 adify.com
 
 # adimg.net
-127.0.0.1 adimg.net
 
 # adimpact.com
 127.0.0.1 adimpact.com
@@ -3423,9 +3419,6 @@
 127.0.0.1 adonspot.com
 
 # adonweb.ru
-127.0.0.1 n.adonweb.ru
-127.0.0.1 st.pc.adonweb.ru
-127.0.0.1 wu.adonweb.ru
 
 # adorigin.com
 127.0.0.1 adorigin.com
@@ -3590,7 +3583,6 @@
 127.0.0.1 adserv.net
 
 # adserver.com
-127.0.0.1 z1.adserver.com
 
 # adserver.pl
 127.0.0.1 adserver.pl
@@ -3610,13 +3602,11 @@
 127.0.0.1 adservingnetwork.com
 
 # adsfac.eu
-127.0.0.1 adsfac.eu
 
 # adsfac.net
 127.0.0.1 adsfac.net
 
 # adsfac.us
-127.0.0.1 adsfac.us
 
 # adsfactor.net
 
@@ -4262,8 +4252,6 @@
 
 # alice.it
 127.0.0.1 adimg.alice.it
-127.0.0.1 adv.alice.it
-127.0.0.1 advloc.alice.it
 
 # aliexpress.com
 127.0.0.1 best.aliexpress.com
@@ -4909,7 +4897,6 @@
 # avsystemcare.com
 
 # avusa.co.za
-127.0.0.1 ads.avusa.co.za
 
 # awasete.com
 127.0.0.1 img.awasete.com
@@ -5608,7 +5595,6 @@
 127.0.0.1 philosophy.blogmura.com
 
 # blogreaderproject.com
-127.0.0.1 t.blogreaderproject.com
 
 # blogrush.com
 127.0.0.1 blogrush.com
@@ -6212,7 +6198,6 @@
 127.0.0.1 caribbeancom.com
 
 # carocean.co.uk
-127.0.0.1 ads.carocean.co.uk
 
 # carpediem.fr
 127.0.0.1 10661.kit.carpediem.fr
@@ -6432,7 +6417,6 @@
 127.0.0.1 trk.cetrk.com
 
 # cgchannel.com
-127.0.0.1 ads.cgchannel.com
 
 # cgi.cz
 127.0.0.1 ad.cgi.cz
@@ -6688,7 +6672,6 @@
 # clickcompare.co.uk
 
 # clickedyclick.com
-127.0.0.1 clickedyclick.com
 
 # clickeye.cn
 127.0.0.1 clickeye.cn
@@ -9988,7 +9971,6 @@
 # formulas.jp
 
 # fortunecity.com
-127.0.0.1 ads.fortunecity.com
 
 # fortunecity.de
 127.0.0.1 ads.fortunecity.de
@@ -10254,7 +10236,6 @@
 127.0.0.1 static.fxcm.co.uk
 
 # fxdefx.com
-127.0.0.1 image.fxdefx.com
 
 # fxstyle.net
 127.0.0.1 fxstyle.net
@@ -10866,9 +10847,6 @@
 127.0.0.1 xad200.goo.ne.jp
 
 # goodad.jp
-127.0.0.1 ad.dev.goodad.jp
-127.0.0.1 cdn.goodad.jp
-127.0.0.1 media.goodad.jp
 
 # goodadvert.ru
 127.0.0.1 engine.goodadvert.ru
@@ -11651,7 +11629,6 @@
 127.0.0.1 loc1.hitsprocessor.com
 
 # hitstatus.com
-127.0.0.1 hitstatus.com
 
 # hitta.se
 127.0.0.1 eas.hitta.se
@@ -13074,7 +13051,6 @@
 127.0.0.1 manage-qa.juicyads.com
 127.0.0.1 manage.juicyads.com
 127.0.0.1 mobile.juicyads.com
-127.0.0.1 px.juicyads.com
 127.0.0.1 redir.juicyads.com
 127.0.0.1 secure.juicyads.com
 127.0.0.1 static.juicyads.com
@@ -13296,7 +13272,6 @@
 127.0.0.1 kochava.com
 
 # kodansha.pub
-127.0.0.1 cdn.ad.kodansha.pub
 
 # kohls.com
 127.0.0.1 ww9.kohls.com
@@ -13391,8 +13366,6 @@
 127.0.0.1 tag.ladsp.com
 
 # ladycash.ru
-127.0.0.1 n.ladycash.ru
-127.0.0.1 st.ladycash.ru
 
 # lakequincy.com
 
@@ -14251,7 +14224,6 @@
 127.0.0.1 www.logly.co.jp
 
 # logua.com
-127.0.0.1 logua.com
 
 # lolafree.com
 127.0.0.1 lolafree.com
@@ -14283,7 +14255,6 @@
 127.0.0.1 banners.lottoelite.com
 
 # loufile.ru
-127.0.0.1 loufile.ru
 
 # loveplanet.ru
 127.0.0.1 partner.loveplanet.ru
@@ -14702,7 +14673,6 @@
 127.0.0.1 tags.mediaforge.com
 
 # mediafriendsinc.com
-127.0.0.1 dev.mediafriendsinc.com
 
 # mediageneral.com
 127.0.0.1 mediageneral.com
@@ -16308,7 +16278,6 @@
 127.0.0.1 gov-staging-otlp.nr-data.net
 127.0.0.1 mobile-collector.eu01.nr-data.net
 127.0.0.1 otlp.nr-data.net
-127.0.0.1 request-reflector.nr-data.net
 127.0.0.1 service.nr-data.net
 127.0.0.1 staging-bam-cell.nr-data.net
 127.0.0.1 staging-bam.nr-data.net
@@ -17031,8 +17000,6 @@
 127.0.0.1 paulsnetwork.com
 
 # pay-click.ru
-127.0.0.1 n.pay-click.ru
-127.0.0.1 st.pay-click.ru
 
 # paycount.com
 127.0.0.1 ad107.paycount.com
@@ -17871,7 +17838,6 @@
 127.0.0.1 secure.quantserve.com
 
 # quebec-bin.com
-127.0.0.1 za1.quebec-bin.com
 
 # quebec-lea.com
 
@@ -18189,7 +18155,6 @@
 127.0.0.1 regnow.com
 
 # regulationprivilegescan.top
-127.0.0.1 regulationprivilegescan.top
 
 # reimageplus.com
 
@@ -18200,7 +18165,6 @@
 
 # reklamstore.com
 127.0.0.1 ad.reklamstore.com
-127.0.0.1 adserver.reklamstore.com
 127.0.0.1 adstest.reklamstore.com
 
 # relaido.jp
@@ -18725,7 +18689,6 @@
 127.0.0.1 metrics.seattlepi.com
 
 # secprotection.com
-127.0.0.1 secprotection.com
 
 # secrets40.com
 
@@ -19620,7 +19583,6 @@
 127.0.0.1 socialmedia.com
 
 # socialspark.com
-127.0.0.1 socialspark.com
 
 # sociomantic.com
 127.0.0.1 sociomantic.com
@@ -20982,7 +20944,6 @@
 127.0.0.1 metrics.toyota.com
 
 # tpage.com
-127.0.0.1 banner.tpage.com
 
 # tracemyip.org
 127.0.0.1 tracemyip.org
@@ -21931,8 +21892,6 @@
 127.0.0.1 syndication1.viraladnetwork.net
 
 # virgilio.it
-127.0.0.1 adimg.virgilio.it
-127.0.0.1 adv.virgilio.it
 
 # virginmedia.com
 127.0.0.1 adserver.virginmedia.com
@@ -22707,7 +22666,6 @@
 127.0.0.1 worldwide-cash.net
 
 # worthathousandwords.com
-127.0.0.1 js.worthathousandwords.com
 
 # wp.com
 127.0.0.1 stats.wp.com
@@ -22774,8 +22732,6 @@
 # xb11766.com
 
 # xbiz.com
-127.0.0.1 ads.xbiz.com
-127.0.0.1 exchange.xbiz.com
 
 # xbox.com
 127.0.0.1 o.xbox.com
@@ -22815,7 +22771,6 @@
 127.0.0.1 logc11.xiti.com
 127.0.0.1 logc13.xiti.com
 127.0.0.1 logc14.xiti.com
-127.0.0.1 logc142.xiti.com
 127.0.0.1 logc173.xiti.com
 127.0.0.1 logc181.xiti.com
 127.0.0.1 logc2.xiti.com
@@ -22826,7 +22781,6 @@
 127.0.0.1 logc26.xiti.com
 127.0.0.1 logc3.xiti.com
 127.0.0.1 logc31.xiti.com
-127.0.0.1 logc32.xiti.com
 127.0.0.1 logc35.xiti.com
 127.0.0.1 logc8.xiti.com
 127.0.0.1 logi1.xiti.com
@@ -22849,7 +22803,6 @@
 127.0.0.1 logliberation.xiti.com
 127.0.0.1 logp.xiti.com
 127.0.0.1 logp2.xiti.com
-127.0.0.1 logp3.xiti.com
 127.0.0.1 logp4.xiti.com
 127.0.0.1 logp5.xiti.com
 127.0.0.1 logp6.xiti.com
