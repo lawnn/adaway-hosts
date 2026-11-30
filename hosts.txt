@@ -5,8 +5,8 @@
 #         https://logroid.blogspot.com/
 #         https://twitter.com/logroid
 #
-# last updated: 2026/11/01
-# block hosts: 12493 entry
+# last updated: 2026/12/01
+# block hosts: 12403 entry
 
 # 00fun.com
 127.0.0.1 00fun.com
@@ -2059,7 +2059,6 @@
 
 # ad-generation.jp
 127.0.0.1 ad-generation.jp
-127.0.0.1 ssp-jenkins-master.dev.ad-generation.jp
 127.0.0.1 vmap.v.ad-generation.jp
 
 # ad-hatena.com
@@ -3614,7 +3613,6 @@
 127.0.0.1 adshooter.com
 
 # adshuh.com
-127.0.0.1 adshuh.com
 
 # adside.com
 127.0.0.1 adside.com
@@ -3650,7 +3648,6 @@
 127.0.0.1 telgids.adsolutions.nl
 
 # adsonar.com
-127.0.0.1 foxnews.adsonar.com
 
 # adspeed.com
 127.0.0.1 serv.adspeed.com
@@ -3838,7 +3835,6 @@
 # adultworld.com
 
 # adv-adserver.com
-127.0.0.1 adv-adserver.com
 
 # advack.net
 127.0.0.1 advack.net
@@ -4275,7 +4271,6 @@
 127.0.0.1 cdn.allegedmedia.com
 
 # alleliteads.com
-127.0.0.1 cdn.alleliteads.com
 
 # allinsearch.net
 
@@ -4452,13 +4447,11 @@
 # amoad.com
 127.0.0.1 a2.amoad.com
 127.0.0.1 acs.amoad.com
-127.0.0.1 at.amoad.com
 127.0.0.1 cs.amoad.com
 127.0.0.1 d.amoad.com
 127.0.0.1 i.amoad.com
 127.0.0.1 j.amoad.com
 127.0.0.1 kr.games.amoad.com
-127.0.0.1 m.amoad.com
 127.0.0.1 mail.amoad.com
 127.0.0.1 mailadmin.amoad.com
 127.0.0.1 manage.amoad.com
@@ -4471,7 +4464,6 @@
 127.0.0.1 sync.ca-conv.amoad.com
 127.0.0.1 test.amoad.com
 127.0.0.1 u.amoad.com
-127.0.0.1 v.amoad.com
 127.0.0.1 webmail.amoad.com
 127.0.0.1 www.amoad.com
 
@@ -4791,7 +4783,6 @@
 127.0.0.1 atlasdmt.com
 
 # atown.jp
-127.0.0.1 ad.atown.jp
 
 # atspace.com
 127.0.0.1 classifieds.atspace.com
@@ -4809,7 +4800,6 @@
 127.0.0.1 ad.aucfan.com
 
 # auction.co.kr
-127.0.0.1 ad.auction.co.kr
 
 # auctionads.com
 127.0.0.1 ads.auctionads.com
@@ -4917,31 +4907,6 @@
 127.0.0.1 awin1.com
 
 # axf8.net
-127.0.0.1 0d7292.r.axf8.net
-127.0.0.1 0f36f3.r.axf8.net
-127.0.0.1 247590.r.axf8.net
-127.0.0.1 276bf6.r.axf8.net
-127.0.0.1 332645.r.axf8.net
-127.0.0.1 3bb4f0.r.axf8.net
-127.0.0.1 72d329.r.axf8.net
-127.0.0.1 8cb8a3.r.axf8.net
-127.0.0.1 8d6274.r.axf8.net
-127.0.0.1 8d6274.t.axf8.net
-127.0.0.1 994119.r.axf8.net
-127.0.0.1 9d060c.r.axf8.net
-127.0.0.1 ab44aa.r.axf8.net
-127.0.0.1 b3a70b.t.axf8.net
-127.0.0.1 b5057c.r.axf8.net
-127.0.0.1 c2c738.r.axf8.net
-127.0.0.1 caea4e.r.axf8.net
-127.0.0.1 caea4e.t.axf8.net
-127.0.0.1 d077aa.r.axf8.net
-127.0.0.1 d3fd89.r.axf8.net
-127.0.0.1 d9d0e0.r.axf8.net
-127.0.0.1 e35fbf.t.axf8.net
-127.0.0.1 e3f364.r.axf8.net
-127.0.0.1 fdff44.r.axf8.net
-127.0.0.1 fdff44.t.axf8.net
 
 # axia-hakusan.com
 127.0.0.1 axia-hakusan.com
@@ -5181,7 +5146,6 @@
 127.0.0.1 barilliance.net
 
 # barrapunto.com
-127.0.0.1 adserver.barrapunto.com
 
 # basal.ca
 
@@ -5730,7 +5694,6 @@
 127.0.0.1 banners.bookofsex.com
 
 # boom.ro
-127.0.0.1 boom.ro
 
 # boost-next.co.jp
 127.0.0.1 boost-next.co.jp
@@ -7805,7 +7768,6 @@
 127.0.0.1 dialxs.nl
 
 # diangao.com
-127.0.0.1 diangao.com
 
 # dice.com
 127.0.0.1 stats.dice.com
@@ -8187,7 +8149,6 @@
 # dolphinbrowser.com
 
 # domainadvertising.com
-127.0.0.1 publishers.domainadvertising.com
 
 # domainbg.com
 127.0.0.1 ads.domainbg.com
@@ -8379,7 +8340,6 @@
 127.0.0.1 om.dowjoneson.com
 
 # download-performance.com
-127.0.0.1 download-performance.com
 
 # download.com
 127.0.0.1 bwp.download.com
@@ -9999,7 +9959,6 @@
 127.0.0.1 api.fout.jp
 127.0.0.1 appconf.rfp.fout.jp
 127.0.0.1 bid.fout.jp
-127.0.0.1 cf.fout.jp
 127.0.0.1 click.fout.jp
 127.0.0.1 click.rfp.fout.jp
 127.0.0.1 cnt.fout.jp
@@ -10609,7 +10568,6 @@
 127.0.0.1 geovisite.com
 
 # gepime.com
-127.0.0.1 adv.gepime.com
 
 # get-express-vpn.online
 127.0.0.1 www.get-express-vpn.online
@@ -10849,8 +10807,6 @@
 # goodad.jp
 
 # goodadvert.ru
-127.0.0.1 engine.goodadvert.ru
-127.0.0.1 files.goodadvert.ru
 
 # gooddata.com
 127.0.0.1 gooddata.com
@@ -11143,7 +11099,6 @@
 127.0.0.1 ad.hankooki.com
 
 # hao123img.com
-127.0.0.1 s0.hao123img.com
 
 # happypuppy.com
 127.0.0.1 adserv.happypuppy.com
@@ -11256,8 +11211,6 @@
 127.0.0.1 utrack.hexun.com
 
 # hexus.net
-127.0.0.1 ads.hexus.net
-127.0.0.1 uk.ads.hexus.net
 
 # heypo.com
 127.0.0.1 ad.heypo.com
@@ -12113,7 +12066,6 @@
 127.0.0.1 affiliate.icdsoft.com
 
 # icelandair.com
-127.0.0.1 ssdc.icelandair.com
 
 # icerocket.com
 127.0.0.1 tracker.icerocket.com
@@ -12591,13 +12543,11 @@
 # insidebandwidth.com
 
 # insightexpress.com
-127.0.0.1 ad.insightexpress.com
 127.0.0.1 insightexpress.com
 
 # insightexpressai.com
 127.0.0.1 ad.insightexpressai.com
 127.0.0.1 core.insightexpressai.com
-127.0.0.1 icompass.insightexpressai.com
 127.0.0.1 insightexpressai.com
 
 # insite.com.br
@@ -12606,7 +12556,6 @@
 127.0.0.1 insites.be
 
 # inskinad.com
-127.0.0.1 inskinad.com
 
 # inspectorclick.com
 
@@ -12768,7 +12717,6 @@
 # iperceptions.com
 127.0.0.1 4q.iperceptions.com
 127.0.0.1 4qinvite.4q.iperceptions.com
-127.0.0.1 group11.iperceptions.com
 127.0.0.1 iperceptions.com
 127.0.0.1 ips-invite.iperceptions.com
 
@@ -14476,7 +14424,6 @@
 127.0.0.1 marketgid.com
 
 # marketing-issue.com
-127.0.0.1 marketing-issue.com
 
 # marketing.com
 
@@ -14691,10 +14638,6 @@
 127.0.0.1 mediamath.com
 
 # median.hu
-127.0.0.1 audit.median.hu
-127.0.0.1 audit1.median.hu
-127.0.0.1 audit2.median.hu
-127.0.0.1 audit3.median.hu
 127.0.0.1 median.hu
 
 # medianext.com
@@ -14872,8 +14815,6 @@
 127.0.0.1 item.microad.jp
 127.0.0.1 kyushu.microad.jp
 127.0.0.1 linx-cache.microad.jp
-127.0.0.1 linx.microad.jp
-127.0.0.1 linx.send.microad.jp
 127.0.0.1 machiage.microad.jp
 127.0.0.1 microad.jp
 127.0.0.1 prcache.microad.jp
@@ -15280,9 +15221,7 @@
 127.0.0.1 mtburn.com
 
 # mtree.com
-127.0.0.1 clicktraq.mtree.com
 127.0.0.1 counter.mtree.com
-127.0.0.1 dyntraq.mtree.com
 127.0.0.1 mt1.mtree.com
 127.0.0.1 mt10.mtree.com
 127.0.0.1 mt103.mtree.com
@@ -15450,7 +15389,6 @@
 127.0.0.1 mypersonalhttp.com
 
 # myplay.com
-127.0.0.1 metrics.myplay.com
 
 # mypoints.com
 127.0.0.1 mypoints.com
@@ -15518,7 +15456,6 @@
 127.0.0.1 ads.myx.net
 
 # n69.com
-127.0.0.1 n69.com
 
 # nabebugyou.com
 127.0.0.1 x4.nabebugyou.com
@@ -15860,7 +15797,6 @@
 127.0.0.1 adlev.neodatagroup.com
 
 # neoffic.com
-127.0.0.1 neoffic.com
 
 # neofield.click
 127.0.0.1 neofield.click
@@ -15897,7 +15833,6 @@
 # netapp.com
 
 # netavenir.com
-127.0.0.1 engine.espace.netavenir.com
 
 # netbookia.net
 127.0.0.1 netpool.netbookia.net
@@ -16470,7 +16405,6 @@
 127.0.0.1 ads.omaha.com
 
 # omegatrak.com
-127.0.0.1 trk.omegatrak.com
 
 # omgpop.com
 
@@ -17159,7 +17093,6 @@
 127.0.0.1 www.performanceonclick.com
 
 # performancerevenues.com
-127.0.0.1 tracking.performancerevenues.com
 
 # performgroup.com
 127.0.0.1 images.eplayer.performgroup.com
@@ -17783,7 +17716,6 @@
 
 # qiyi.com
 127.0.0.1 api.cupid.qiyi.com
-127.0.0.1 jsmsg.video.qiyi.com
 127.0.0.1 msg.video.qiyi.com
 
 # qizhao.com
@@ -18105,7 +18037,6 @@
 127.0.0.1 adworks.rediff.com
 127.0.0.1 im.rediff.com
 127.0.0.1 imads.rediff.com
-127.0.0.1 imadworks.rediff.com
 
 # redigy.cz
 127.0.0.1 banik.redigy.cz
@@ -18538,9 +18469,6 @@
 127.0.0.1 ad.sbb.bg
 
 # sbs.co.kr
-127.0.0.1 ad1.sbs.co.kr
-127.0.0.1 ad2.sbs.co.kr
-127.0.0.1 ad3.sbs.co.kr
 
 # scabee.com
 
@@ -19531,14 +19459,12 @@
 
 # socdm.com
 127.0.0.1 abematv.socdm.com
-127.0.0.1 adc.auone.socdm.com
 127.0.0.1 adfuri.socdm.com
 127.0.0.1 adgen.socdm.com
 127.0.0.1 admax.socdm.com
 127.0.0.1 adstir.socdm.com
 127.0.0.1 aol.socdm.com
 127.0.0.1 apc.socdm.com
-127.0.0.1 audr.iida.socdm.com
 127.0.0.1 bid.dr.socdm.com
 127.0.0.1 bid.socdm.com
 127.0.0.1 bid2.dr.socdm.com
@@ -19560,8 +19486,6 @@
 127.0.0.1 nazs.socdm.com
 127.0.0.1 oo.socdm.com
 127.0.0.1 openx.socdm.com
-127.0.0.1 re.socdm.com
-127.0.0.1 rel.socdm.com
 127.0.0.1 rubicon.socdm.com
 127.0.0.1 rwrd.socdm.com
 127.0.0.1 sr.socdm.com
@@ -19627,7 +19551,6 @@
 127.0.0.1 crux.songline.com
 
 # sonicsense.jp
-127.0.0.1 affiliate.sonicsense.jp
 
 # sonnabakana.com
 127.0.0.1 ct2.sonnabakana.com
@@ -20556,7 +20479,6 @@
 127.0.0.1 textad.net
 
 # textads.biz
-127.0.0.1 textads.biz
 
 # textads.lv
 127.0.0.1 show.textads.lv
@@ -21227,7 +21149,6 @@
 127.0.0.1 openad.travelnow.com
 
 # travelocity.com
-127.0.0.1 dm.travelocity.com
 
 # travelrich.com
 127.0.0.1 ettoday.travelrich.com
@@ -21449,7 +21370,6 @@
 127.0.0.1 uclick.com
 
 # ucontent.net
-127.0.0.1 assets.ucontent.net
 
 # ucoz.com
 127.0.0.1 raskrutka.ucoz.com
@@ -21655,7 +21575,6 @@
 127.0.0.1 ads5.utopiad.com
 127.0.0.1 ads6.utopiad.com
 127.0.0.1 ads8.utopiad.com
-127.0.0.1 ads8.utopiad.comcb3.utopiad.com
 127.0.0.1 utopiad.com
 
 # utrade.com
@@ -22356,7 +22275,6 @@
 127.0.0.1 osc.webroot.com
 
 # webry.info
-127.0.0.1 osusume.at.webry.info
 
 # webscouter.net
 127.0.0.1 jaicon.webscouter.net
@@ -22709,13 +22627,6 @@
 # x-road.co.kr
 
 # x-traceur.com
-127.0.0.1 a1.x-traceur.com
-127.0.0.1 a12.x-traceur.com
-127.0.0.1 a18.x-traceur.com
-127.0.0.1 a20.x-traceur.com
-127.0.0.1 a3.x-traceur.com
-127.0.0.1 logos.x-traceur.com
-127.0.0.1 services.x-traceur.com
 
 # x-value.net
 127.0.0.1 x-value.net
@@ -22955,7 +22866,6 @@
 127.0.0.1 ov.yahoo.co.jp
 127.0.0.1 promotionalads.yahoo.co.jp
 127.0.0.1 rd.listing.yahoo.co.jp
-127.0.0.1 yads.yahoo.co.jp
 127.0.0.1 yads.yjtag.yahoo.co.jp
 127.0.0.1 ybx.yahoo.co.jp
 
