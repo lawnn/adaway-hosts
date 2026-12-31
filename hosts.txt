@@ -5,8 +5,8 @@
 #         https://logroid.blogspot.com/
 #         https://twitter.com/logroid
 #
-# last updated: 2026/12/01
-# block hosts: 12403 entry
+# last updated: 2027/01/01
+# block hosts: 12332 entry
 
 # 00fun.com
 127.0.0.1 00fun.com
@@ -1639,7 +1639,6 @@
 127.0.0.1 js.users.51.la
 
 # 51.net
-127.0.0.1 ads.51.net
 
 # 51link.com
 127.0.0.1 51link.com
@@ -1758,7 +1757,6 @@
 
 # a-pagerank.net
 127.0.0.1 a-pagerank.net
-127.0.0.1 pv.a-pagerank.net
 
 # a-shopweb.com
 127.0.0.1 counter.a-shopweb.com
@@ -1869,7 +1867,6 @@
 # abctv.com
 
 # abema.io
-127.0.0.1 auth-business.ad.abema.io
 127.0.0.1 avod.ad.abema.io
 127.0.0.1 business-gateway.ad.abema.io
 127.0.0.1 business.ad.abema.io
@@ -2184,7 +2181,6 @@
 127.0.0.1 ad-track.jp
 127.0.0.1 admin.ad-track.jp
 127.0.0.1 af.ad-track.jp
-127.0.0.1 dev.af.ad-track.jp
 127.0.0.1 mail.ad-track.jp
 
 # ad-up.com
@@ -2333,14 +2329,11 @@
 127.0.0.1 t.adclr.jp
 
 # adcolony.com
-127.0.0.1 adc-launch-gcp-dev.adcolony.com
-127.0.0.1 adc-launch-gcp-stage.adcolony.com
 127.0.0.1 adc3-launch.adcolony.com
 127.0.0.1 adcolony.com
 127.0.0.1 ads.adcolony.com
 127.0.0.1 ads20.adcolony.com
 127.0.0.1 ads30.adcolony.com
-127.0.0.1 adserver-gcp-v2.adcolony.com
 127.0.0.1 androidads20.adcolony.com
 127.0.0.1 androidads20staging.adcolony.com
 127.0.0.1 androidads21.adcolony.com
@@ -2362,7 +2355,6 @@
 127.0.0.1 c4da.adcolony.com
 127.0.0.1 c4dm.adcolony.com
 127.0.0.1 c4ds.adcolony.com
-127.0.0.1 clients-api.adcolony.com
 127.0.0.1 clients.adcolony.com
 127.0.0.1 composer.adcolony.com
 127.0.0.1 cpa.adcolony.com
@@ -2376,10 +2368,8 @@
 127.0.0.1 events3alt.adcolony.com
 127.0.0.1 events3staging.adcolony.com
 127.0.0.1 ftp.adcolony.com
-127.0.0.1 gcp-grafana-qa.adcolony.com
 127.0.0.1 gcp-service-deployer.adcolony.com
 127.0.0.1 go-pardot.adcolony.com
-127.0.0.1 in-gcp-jenkins-gitlab-proxy-qa.adcolony.com
 127.0.0.1 iosads20.adcolony.com
 127.0.0.1 iosads22.adcolony.com
 127.0.0.1 iosads24.adcolony.com
@@ -2394,7 +2384,6 @@
 127.0.0.1 iosads4-8.adcolony.com
 127.0.0.1 iosads4-9.adcolony.com
 127.0.0.1 mail.adcolony.com
-127.0.0.1 ops.adcolony.com
 127.0.0.1 partnerships.adcolony.com
 127.0.0.1 pie.adcolony.com
 127.0.0.1 privacy.adcolony.com
@@ -5657,7 +5646,6 @@
 # bodisparking.com
 
 # bodybuilding.com
-127.0.0.1 n.bodybuilding.com
 
 # boingdragon.com
 127.0.0.1 boingdragon.com
@@ -5739,7 +5727,6 @@
 127.0.0.1 mad2.brandreachsys.com
 
 # bravediary.com
-127.0.0.1 yoursubdomain.bravediary.com
 
 # bravejournal.com
 127.0.0.1 alpventures.bravejournal.com
@@ -6484,7 +6471,6 @@
 127.0.0.1 adimg1.chosun.com
 127.0.0.1 cad.chosun.com
 127.0.0.1 hitlog2.chosun.com
-127.0.0.1 hitweb.chosun.com
 
 # choumusubi.com
 127.0.0.1 ct1.choumusubi.com
@@ -6966,7 +6952,6 @@
 127.0.0.1 c.codeonclick.com
 
 # coldhardcash.com
-127.0.0.1 redirects.coldhardcash.com
 
 # collegclub.com
 127.0.0.1 ads.collegclub.com
@@ -7711,7 +7696,6 @@
 127.0.0.1 ads.desktopscans.com
 
 # desktopsmiley.com
-127.0.0.1 download2.desktopsmiley.com
 
 # desmoinesregister.com
 127.0.0.1 ads.desmoinesregister.com
@@ -7851,10 +7835,6 @@
 127.0.0.1 omnikool.discovery.com
 
 # disk11.com
-127.0.0.1 ns1.disk11.com
-127.0.0.1 ns2.disk11.com
-127.0.0.1 ns3.disk11.com
-127.0.0.1 ns4.disk11.com
 
 # disqus.com
 127.0.0.1 juggler.services.disqus.com
@@ -9933,7 +9913,6 @@
 # fortunecity.com
 
 # fortunecity.de
-127.0.0.1 ads.fortunecity.de
 
 # forvideo.at
 127.0.0.1 forvideo.at
@@ -10529,7 +10508,6 @@
 # genericlink.com
 
 # geniee.jp
-127.0.0.1 geniee.jp
 
 # genieedmp.com
 127.0.0.1 genieedmp.com
@@ -10673,7 +10651,6 @@
 127.0.0.1 ssif1.globalsign.com
 
 # globalsportsmedia.com
-127.0.0.1 ads.globalsportsmedia.com
 
 # globaltrack.com
 127.0.0.1 globaltrack.com
@@ -10751,7 +10728,6 @@
 127.0.0.1 adserver2.goals365.com
 
 # goclick.com
-127.0.0.1 goclick.com
 
 # godatafeed.com
 127.0.0.1 tracking.godatafeed.com
@@ -10796,11 +10772,7 @@
 127.0.0.1 a1.goo.ne.jp
 127.0.0.1 ad.goo.ne.jp
 127.0.0.1 ad501.goo.ne.jp
-127.0.0.1 adcdn.goo.ne.jp
-127.0.0.1 advertising.goo.ne.jp
-127.0.0.1 ashiato.goo.ne.jp
 127.0.0.1 jira.ad.goo.ne.jp
-127.0.0.1 jupyter.ad.goo.ne.jp
 127.0.0.1 stash.ad.goo.ne.jp
 127.0.0.1 xad200.goo.ne.jp
 
@@ -12261,28 +12233,10 @@
 127.0.0.1 rot2.imoti.net
 
 # impact-ad.jp
-127.0.0.1 193.impact-ad.jp
 127.0.0.1 a.one.impact-ad.jp
 127.0.0.1 alpha.impact-ad.jp
-127.0.0.1 as.ch.impact-ad.jp
-127.0.0.1 as.cw.impact-ad.jp
-127.0.0.1 as.dc.impact-ad.jp
-127.0.0.1 as.gd.impact-ad.jp
-127.0.0.1 as.gn.impact-ad.jp
-127.0.0.1 as.gv.impact-ad.jp
-127.0.0.1 as.hi.impact-ad.jp
 127.0.0.1 as.ief.impact-ad.jp
-127.0.0.1 as.in.impact-ad.jp
-127.0.0.1 as.mc.impact-ad.jp
 127.0.0.1 as.nn.impact-ad.jp
-127.0.0.1 as.oe.impact-ad.jp
-127.0.0.1 as.ri.impact-ad.jp
-127.0.0.1 as.se.impact-ad.jp
-127.0.0.1 as.sp.impact-ad.jp
-127.0.0.1 as.ss.impact-ad.jp
-127.0.0.1 as.yi.impact-ad.jp
-127.0.0.1 as.yl.impact-ad.jp
-127.0.0.1 as.yp.impact-ad.jp
 127.0.0.1 aw.dw.impact-ad.jp
 127.0.0.1 c.one.impact-ad.jp
 127.0.0.1 crrc.impact-ad.jp
@@ -12297,7 +12251,6 @@
 127.0.0.1 m.one.impact-ad.jp
 127.0.0.1 one.impact-ad.jp
 127.0.0.1 penta.a.one.impact-ad.jp
-127.0.0.1 rep.ai.impact-ad.jp
 127.0.0.1 spr.impact-ad.jp
 127.0.0.1 staging.feedback.impact-ad.jp
 127.0.0.1 staging.impact-ad.jp
@@ -12466,7 +12419,6 @@
 
 # infolife.mobi
 127.0.0.1 adconfig.infolife.mobi
-127.0.0.1 app.infolife.mobi
 127.0.0.1 cus.infolife.mobi
 
 # infolink.com
@@ -14074,7 +14026,6 @@
 127.0.0.1 blogroll.livedoor.net
 
 # livedots.net
-127.0.0.1 livedots.net
 
 # livehelper.com
 127.0.0.1 js.livehelper.com
@@ -14241,7 +14192,6 @@
 127.0.0.1 adserver.lunarpages.com
 
 # luno.net
-127.0.0.1 ads.luno.net
 
 # lupa.cz
 127.0.0.1 ad.lupa.cz
@@ -14790,7 +14740,6 @@
 127.0.0.1 x8.michikusa.jp
 
 # microad.co.jp
-127.0.0.1 app.microad.co.jp
 127.0.0.1 developers.microad.co.jp
 127.0.0.1 origin-www.microad.co.jp
 127.0.0.1 recruit.microad.co.jp
@@ -14801,20 +14750,15 @@
 # microad.jp
 127.0.0.1 aid.send.microad.jp
 127.0.0.1 cache.send.microad.jp
-127.0.0.1 caumii.microad.jp
 127.0.0.1 cdn.microad.jp
 127.0.0.1 compass.microad.jp
-127.0.0.1 cross-border.microad.jp
 127.0.0.1 d-cache.microad.jp
 127.0.0.1 d-track.send.microad.jp
 127.0.0.1 deb.send.microad.jp
 127.0.0.1 demand-services-lp.microad.jp
 127.0.0.1 demand-services.microad.jp
-127.0.0.1 dex.microad.jp
 127.0.0.1 east.microad.jp
-127.0.0.1 item.microad.jp
 127.0.0.1 kyushu.microad.jp
-127.0.0.1 linx-cache.microad.jp
 127.0.0.1 machiage.microad.jp
 127.0.0.1 microad.jp
 127.0.0.1 prcache.microad.jp
@@ -15056,7 +15000,6 @@
 127.0.0.1 stats.mondespersistants.com
 
 # mondogames.com
-127.0.0.1 ads.mondogames.com
 
 # monetate.net
 127.0.0.1 a.monetate.net
@@ -15140,7 +15083,6 @@
 127.0.0.1 banners.moviegoods.com
 
 # moviesocean.com
-127.0.0.1 moviesocean.com
 
 # mp-success.com
 127.0.0.1 mp-success.com
@@ -15332,8 +15274,6 @@
 127.0.0.1 siteminer.mycomputer.com
 
 # mycounter.com.ua
-127.0.0.1 get.mycounter.com.ua
-127.0.0.1 scripts.mycounter.com.ua
 
 # mycounter.ua
 127.0.0.1 get.mycounter.ua
@@ -16641,7 +16581,6 @@
 127.0.0.1 metrics.oreilly.com
 
 # oscium.com
-127.0.0.1 analytics.oscium.com
 
 # osdi.org
 127.0.0.1 osdi.org
@@ -16676,7 +16615,6 @@
 127.0.0.1 md.ournet-analytics.com
 
 # ourstats.de
-127.0.0.1 logging.ourstats.de
 
 # ourtoolbar.com
 127.0.0.1 pcbutts1.ourtoolbar.com
@@ -17006,7 +16944,6 @@
 127.0.0.1 ad.pdassi.de
 
 # pdbox.co.kr
-127.0.0.1 adv.pdbox.co.kr
 
 # pdn-2.com
 127.0.0.1 xml.pdn-2.com
@@ -17798,7 +17735,6 @@
 
 # quisma.com
 127.0.0.1 quisma.com
-127.0.0.1 tracking.quisma.com
 
 # quoka.de
 127.0.0.1 ads.quoka.de
@@ -18262,7 +18198,6 @@
 # riskwaters.com
 
 # rk400.com
-127.0.0.1 rk400.com
 
 # rkads.com
 127.0.0.1 ad.rkads.com
@@ -18969,7 +18904,6 @@
 127.0.0.1 access.shinobi.jp
 127.0.0.1 adf.shinobi.jp
 127.0.0.1 adm.shinobi.jp
-127.0.0.1 admarket.shinobi.jp
 127.0.0.1 admax.shinobi.jp
 127.0.0.1 adtargeting.shinobi.jp
 127.0.0.1 ajax-proxy.shinobi.jp
@@ -20978,7 +20912,6 @@
 # trademe.co.nz
 
 # trader.ca
-127.0.0.1 adserver.trader.ca
 
 # traderonline.com
 127.0.0.1 sdc.traderonline.com
@@ -21318,7 +21251,6 @@
 # tvnorge.no
 
 # tvplusnewtab.com
-127.0.0.1 tvplusnewtab.com
 
 # tweakpc.de
 
@@ -21650,7 +21582,6 @@
 127.0.0.1 valuepay.com
 
 # vampirestat.com
-127.0.0.1 vampirestat.com
 
 # vanityfair.com
 127.0.0.1 stats2.vanityfair.com
@@ -22177,7 +22108,6 @@
 # webcashmaker.com
 
 # webclients.net
-127.0.0.1 webclients.net
 
 # webconnect.net
 127.0.0.1 secure.webconnect.net
@@ -23147,7 +23077,6 @@
 127.0.0.1 ads.yupimsn.com
 
 # yx-ads6.com
-127.0.0.1 yx-ads6.com
 
 # yyapi.net
 127.0.0.1 ad.api.yyapi.net
